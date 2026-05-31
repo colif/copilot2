@@ -1,0 +1,7 @@
+2 significant differences (observed):
+
+1) Left window view: Top image shows a mostly reflective/obscured left window; bottom image shows distinct clouds/sky visible through the left window panes (change in outside view/scene).
+
+2) Sink faucet finish & shape: Top image faucet appears gold/brass with a taller curved neck; bottom image faucet appears silver/chrome and shorter — both color/finish and shape changed.
+
+Confidence: Medium. Please visually verify against the source image.
